@@ -1,0 +1,6 @@
+Enter your first name: Jacob
+Enter your middle name: Louis
+Enter your last name: Gerbasi
+
+My name is Jacob Louis Gerbasi
+My initials are: JLG
